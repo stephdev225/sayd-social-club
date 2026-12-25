@@ -8,7 +8,7 @@ type Section = { h: string; p: string[] };
  */
 export const privacy: Record<"fr" | "en", { updated: string; sections: Section[] }> = {
   fr: {
-    updated: "Dernière mise à jour : 16 octobre 2026",
+    updated: "Dernière mise à jour : 25 décembre 2026",
     sections: [
       {
         h: "En bref",
@@ -27,6 +27,7 @@ export const privacy: Record<"fr" | "en", { updated: string; sections: Section[]
           "Nous recueillons uniquement ce que vous choisissez de nous transmettre par les formulaires du site :",
           "• « Me prévenir » (annonces des soirées) : votre adresse courriel, votre prénom si vous le donnez, la langue du site et la page où vous vous êtes inscrit.",
           "• Contact : votre nom, votre courriel, le sujet choisi et votre message.",
+          "• Annonces par texto (SMS) : votre numéro de téléphone mobile et la date de votre consentement, seulement si vous acceptez de recevoir nos textos.",
           "• Candidature ambassadeur : votre nom, votre courriel, votre téléphone, votre compte Instagram si vous le donnez et votre message.",
           "• Proposition de partenariat : le nom de votre entreprise, votre nom, votre courriel, votre téléphone si vous le donnez, le type de partenariat et votre message.",
           "Comme tout site Web, notre hébergeur enregistre aussi des données techniques de connexion (adresse IP, type de navigateur, page demandée, date et heure). Elles servent uniquement à faire fonctionner le site et à le protéger contre les abus.",
@@ -76,6 +77,14 @@ export const privacy: Record<"fr" | "en", { updated: string; sections: Section[]
           "• Le Point de Vente : vente des billets.",
           "Lorsque des renseignements sont hébergés à l'extérieur du Québec, nous nous assurons au préalable qu'ils bénéficient d'une protection adéquate, comme l'exige la loi.",
           "Nous ne vendons, ne louons et n'échangeons jamais vos renseignements personnels.",
+          "Toutes les catégories ci-dessus excluent les données d’opt-in et le consentement de l’expéditeur des SMS ; ces informations ne seront partagées avec aucun tiers.",
+        ],
+      },
+      {
+        h: "Textos (SMS)",
+        p: [
+          "Si vous acceptez de recevoir nos textos, nous utilisons votre numéro de mobile uniquement pour vous annoncer nos soirées et vous envoyer des rappels pratiques. Vos données d’opt-in et votre consentement aux SMS ne sont jamais vendus ni partagés avec des tiers à des fins de marketing.",
+          "Répondez STOP à tout moment pour ne plus recevoir de textos, ou HELP (AIDE) pour obtenir de l’aide. Des frais de messages et de données peuvent s’appliquer selon votre forfait.",
         ],
       },
       {
@@ -120,11 +129,12 @@ export const privacy: Record<"fr" | "en", { updated: string; sections: Section[]
         h: "Modifications",
         p: ["Nous pouvons mettre à jour cette politique, par exemple si nous ajoutons un service. La date de la dernière mise à jour figure en haut de la page. En cas de changement important, nous l'indiquerons clairement sur le site."],
       },
+      { h: "Qui sommes-nous", p: ["Sayd Social Club est une marque exploitée par Kouamé Risk Management Inc. (NEQ 1179296166), 235, rue Peel, bureau 417, Montréal (Québec) H3C 0P8."] },
       { h: "Nous joindre", p: [`${site.name} — ${site.email} — ${site.phone}`] },
     ],
   },
   en: {
-    updated: "Last updated: October 16, 2026",
+    updated: "Last updated: December 25, 2026",
     sections: [
       {
         h: "In short",
@@ -143,6 +153,7 @@ export const privacy: Record<"fr" | "en", { updated: string; sections: Section[]
           "We only collect what you choose to send us through the site's forms:",
           "• “Notify me” (party announcements): your email address, your first name if you give it, the site language and the page where you signed up.",
           "• Contact: your name, email, chosen subject and message.",
+          "• Text message (SMS) announcements: your mobile number and the date of your consent, only if you agree to receive our texts.",
           "• Ambassador application: your name, email, phone, Instagram account if you give it, and your message.",
           "• Partnership proposal: your company name, your name, email, phone if you give it, the type of partnership and your message.",
           "Like any website, our host also records technical connection data (IP address, browser type, page requested, date and time). It is used only to run the site and protect it from abuse.",
@@ -192,6 +203,14 @@ export const privacy: Record<"fr" | "en", { updated: string; sections: Section[]
           "• Le Point de Vente: ticket sales.",
           "When information is hosted outside Québec, we first make sure it receives adequate protection, as the law requires.",
           "We never sell, rent or trade your personal information.",
+          "All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.",
+        ],
+      },
+      {
+        h: "Text messages (SMS)",
+        p: [
+          "If you agree to receive our texts, we use your mobile number only to announce our parties and send practical reminders. Your SMS opt-in data and consent are never sold or shared with third parties for marketing purposes.",
+          "Reply STOP at any time to stop receiving texts, or HELP for help. Message and data rates may apply depending on your plan.",
         ],
       },
       {
@@ -236,6 +255,7 @@ export const privacy: Record<"fr" | "en", { updated: string; sections: Section[]
         h: "Changes",
         p: ["We may update this policy, for example when we add a service. The date of the last update appears at the top of the page. Any significant change will be clearly indicated on the site."],
       },
+      { h: "Who we are", p: ["Sayd Social Club is a brand operated by Kouamé Risk Management Inc. (Québec enterprise number 1179296166), 235 Peel Street, Suite 417, Montréal, Québec H3C 0P8."] },
       { h: "Contact us", p: [`${site.name} — ${site.email} — ${site.phone}`] },
     ],
   },
@@ -243,22 +263,42 @@ export const privacy: Record<"fr" | "en", { updated: string; sections: Section[]
 
 export const terms: Record<"fr" | "en", { updated: string; sections: Section[] }> = {
   fr: {
-    updated: "Dernière mise à jour : 16 octobre 2026",
+    updated: "Dernière mise à jour : 25 décembre 2026",
     sections: [
       { h: "Billets", p: ["Les billets sont vendus par notre billetterie partenaire, Le Point de Vente, selon ses propres conditions. Chaque billet porte un code unique, valable pour une seule entrée : un code déjà scanné est refusé. Ne partagez pas vos billets."] },
       { h: "Aucun remboursement", p: ["Les billets ne sont ni remboursables ni échangeables, sauf annulation de l'événement par Sayd Social Club."] },
       { h: "Entrée", p: ["L'organisateur et le lieu peuvent refuser l'entrée, notamment en cas de non-respect du code vestimentaire annoncé, de comportement inapproprié ou si l'âge légal n'est pas atteint. Une pièce d'identité peut être demandée."] },
       { h: "Annulation par l'organisateur", p: ["Si un événement est annulé, les détenteurs de billets sont remboursés du prix payé."] },
+      {
+        h: "Programme de textos (SMS)",
+        p: [
+          "En fournissant votre numéro de téléphone mobile, vous acceptez de recevoir des SMS de Sayd Social Club au numéro fourni, envoyés à l’aide d’un système automatisé : annonces de nos soirées, ouverture de la billetterie et rappels pratiques.",
+          "Le consentement n’est pas une condition d’achat. La fréquence des messages varie (environ 4 messages par mois au maximum, avant un événement). Des frais de messages et de données peuvent s’appliquer.",
+          `Répondez STOP pour annuler ou HELP (AIDE) pour obtenir de l’aide. Pour obtenir une assistance supplémentaire, contactez-nous à ${site.email} ou au ${site.phone}.`,
+          "Les opérateurs ne sont pas responsables des messages retardés ou non livrés. Consultez notre politique de confidentialité (saydsocialclub.com/fr/confidentialite) pour savoir comment nous traitons vos renseignements personnels.",
+        ],
+      },
+      { h: "Exploitant", p: ["Sayd Social Club est une marque exploitée par Kouamé Risk Management Inc. (NEQ 1179296166), 235, rue Peel, bureau 417, Montréal (Québec) H3C 0P8."] },
       { h: "Contact", p: [`${site.email} — ${site.phone}`] },
     ],
   },
   en: {
-    updated: "Last updated: October 16, 2026",
+    updated: "Last updated: December 25, 2026",
     sections: [
       { h: "Tickets", p: ["Tickets are sold by our ticketing partner, Le Point de Vente, under its own terms. Each ticket has a unique code valid for one entry: a code that has already been scanned is refused. Don't share your tickets."] },
       { h: "No refunds", p: ["Tickets are non-refundable and non-exchangeable, unless Sayd Social Club cancels the event."] },
       { h: "Entry", p: ["The organiser and the venue may refuse entry, including for not following the announced dress code, inappropriate behaviour, or being under the legal age. ID may be requested."] },
       { h: "Cancellation by the organiser", p: ["If an event is cancelled, ticket holders are refunded the price paid."] },
+      {
+        h: "Text message (SMS) program",
+        p: [
+          "By providing your mobile phone number, you agree to receive text messages from Sayd Social Club at the number provided, sent using an automated system: party announcements, ticket sale openings and practical reminders.",
+          "Consent is not a condition of purchase. Message frequency varies (up to about 4 messages per month, before an event). Message and data rates may apply.",
+          `Reply STOP to cancel or HELP for help. For more assistance, contact us at ${site.email} or ${site.phone}.`,
+          "Carriers are not liable for delayed or undelivered messages. See our privacy policy (saydsocialclub.com/en/confidentialite) to learn how we handle your personal information.",
+        ],
+      },
+      { h: "Operator", p: ["Sayd Social Club is a brand operated by Kouamé Risk Management Inc. (Québec enterprise number 1179296166), 235 Peel Street, Suite 417, Montréal, Québec H3C 0P8."] },
       { h: "Contact", p: [`${site.email} — ${site.phone}`] },
     ],
   },
